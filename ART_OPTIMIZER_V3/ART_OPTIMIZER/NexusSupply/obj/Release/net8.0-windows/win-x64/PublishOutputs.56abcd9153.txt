@@ -1,0 +1,5 @@
+D:\Projeto optimizer ART STORE\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Release\net8.0-windows\win-x64\publish\ArtOptimizer.exe
+D:\Projeto optimizer ART STORE\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Release\net8.0-windows\win-x64\publish\ArtOptimizer.dll
+D:\Projeto optimizer ART STORE\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Release\net8.0-windows\win-x64\publish\ArtOptimizer.deps.json
+D:\Projeto optimizer ART STORE\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Release\net8.0-windows\win-x64\publish\ArtOptimizer.runtimeconfig.json
+D:\Projeto optimizer ART STORE\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Release\net8.0-windows\win-x64\publish\ArtOptimizer.pdb

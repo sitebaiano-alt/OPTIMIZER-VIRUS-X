@@ -1,0 +1,14 @@
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\NexusSupply.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\NexusSupply.AssemblyInfoInputs.cache
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\NexusSupply.AssemblyInfo.cs
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\NexusSupply.csproj.CoreCompileInputs.cache
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Debug\net8.0-windows\ArtOptimizer.exe
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Debug\net8.0-windows\ArtOptimizer.deps.json
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Debug\net8.0-windows\ArtOptimizer.runtimeconfig.json
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Debug\net8.0-windows\ArtOptimizer.dll
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\bin\Debug\net8.0-windows\ArtOptimizer.pdb
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\ArtOptimizer.dll
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\refint\ArtOptimizer.dll
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\ArtOptimizer.pdb
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\NexusSupply.genruntimeconfig.cache
+C:\Users\Miguel\Downloads\ART_OPTIMIZER_V2\ART_OPTIMIZER\NexusSupply\obj\Debug\net8.0-windows\ref\ArtOptimizer.dll

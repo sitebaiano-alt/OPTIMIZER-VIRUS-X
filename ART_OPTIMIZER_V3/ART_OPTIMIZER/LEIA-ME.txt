@@ -1,0 +1,80 @@
+ART OTIMIZER 3.1 (fundo preto + vermelho forte)
+
+COMO ABRIR
+1. Extraia o zip numa pasta NOVA.
+2. Duplo clique em NexusSupply.sln (Visual Studio 2022 com a carga
+   "Desenvolvimento para desktop com .NET" instalada).
+3. Preencha o KeyAuth (veja abaixo) e aperte F5.
+4. Gerar o .exe final: Compilar > Publicar, ou rode:
+   dotnet publish -c Release -r win-x64 --self-contained false
+   (saida em NexusSupply\bin\Release\net8.0-windows\win-x64\publish\)
+
+=====================================================================
+1) KEYAUTH (login e cadastro)  ->  NexusSupply\KeyAuthClient.cs
+=====================================================================
+As 3 informacoes estao EM BRANCO no topo do arquivo. Preencha:
+    ApplicationName    = nome do app no KeyAuth
+    OwnerId            = Owner ID
+    ApplicationVersion = versao cadastrada no KeyAuth (ex.: "1.0")
+Enquanto estiverem vazias, o login mostra "KeyAuth nao configurado".
+- ENTRAR: usuario + senha (KeyAuth "login").
+- CADASTRE-SE: usuario + senha + KEY de licenca (KeyAuth "register").
+- O cartao "TEMPO DA KEY" do menu usa a validade que o KeyAuth devolve.
+  Validade acima de 5 anos aparece como "Vitalicia" (UserSession.LifetimeYears, em Accounts.cs).
+- "Salvar login" guarda usuario e senha no Gerenciador de Credenciais do Windows.
+
+=====================================================================
+2) DISCORD (nome e foto)  ->  NexusSupply\DiscordProfile.cs
+=====================================================================
+Sem navegador, sem site, sem token. O programa le o nome e a foto de quem esta
+logado no Discord DESTE PC pela conexao local do Discord (RPC).
+- Precisa do aplicativo do Discord ABERTO e logado no computador.
+- O "ApplicationId" ja esta preenchido em DiscordProfile.cs.
+- Se o Discord estiver fechado, o painel abre do mesmo jeito (com a inicial do nome).
+  Em MINHA CONTA > PERFIL tem o botao "ATUALIZAR FOTO E NOME DO DISCORD".
+
+=====================================================================
+3) TELA DE CARREGANDO
+=====================================================================
+Depois que o KeyAuth aceita o login, aparece o anel girando com a barra de progresso
+("Validando licenca", "Lendo perfil do Discord", "Carregando painel"). Os passos e os
+tempos estao em AuthForm.RunLoadingAsync.
+
+ONDE MEXER (tudo comentado no codigo)
+  KeyAuthClient.cs     KeyAuth (credenciais em branco no topo)
+  DiscordProfile.cs    leitura local do perfil do Discord (RPC)
+  DiscordAuth.cs       estado da sessao do Discord usado pelo painel
+  Accounts.cs          dados da sessao (usuario, plano, validade da key)
+  AuthForm.cs          login/cadastro + tela de carregando
+  Settings.cs          cores de destaque (lista Accents) e opcoes de particulas/grade
+  Theme.cs             cores do tema (preto e vermelho)
+  MainForm.Fx.cs       fundo (constelacao) e borda de luz
+  Ui.cs                icones vetoriais, emblema da marca (ou logo.png), controles
+  MainForm.cs          janela, barra do topo, menu lateral, cartao do usuario, botoes
+  MainForm.Pages.cs    layout de cada pagina (coordenadas na tela virtual 1280x800)
+  MainForm.Actions.cs  lista de ferramentas de cada pagina (ActionsFor) e monitoramento
+  Sys.cs               o que cada ferramenta faz no Windows (limpeza, energia, rede...)
+  CredStore.cs         Gerenciador de Credenciais do Windows (login salvo)
+
+DADOS
+  %AppData%\NexusSupply\config.json   preferencias do painel
+  (as contas agora ficam no KeyAuth; o arquivo antigo usuarios.json nao e mais usado)
+
+COMO ADICIONAR UMA OTIMIZACAO
+  1) Em Sys.cs crie:  public static string MinhaOtimizacao() { ...; return "Pronto."; }
+  2) Em MainForm.Actions.cs, dentro de ActionsFor, adicione na pagina desejada:
+     T("Nome", "Descricao", () => Confirm("Pergunta?", () => Sys.MinhaOtimizacao())),
+
+O QUE O PAINEL FAZ (e nao faz)
+  - Limpa temporarios/caches/Lixeira/DNS, muda plano de energia, Modo de Jogo,
+    gravacao em segundo plano e efeitos visuais (chaves do SEU usuario).
+  - "Restaurar padroes" desfaz os ajustes. Nada de tweaks perigosos de registro/servicos.
+  - Ganhos reais sao modestos; o espaco liberado costuma ser o efeito mais visivel.
+
+LOGO (ART STORE)
+  O logo ja vai EMBUTIDO no programa (NexusSupply\logo.png). Para trocar sem recompilar,
+  coloque outro logo.png (PNG com fundo transparente) ao lado do .exe.
+
+DESEMPENHO
+  Engrenagem (topo) > APARENCIA: desligue "Animacoes" para ficar o mais leve possivel,
+  ou desligue Particulas / Grade individualmente.
